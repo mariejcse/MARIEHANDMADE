@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Aladin&family=Caveat+Brush&family=Italianno&family=Oldenburg&family=Schoolbell&family=Shadows+Into+Light+Two&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+{
+    box-sizing: border-box;
+}
+.servicios{
+    width: 100%;
+    min-height: 600px;
+    background-color: #FBEDE9;
+    font-family: "Shadows Into Light Two";
+    /* font-size: 10vw !important; */
+    text-align: center;
+    padding-top: 0px;
+}
+.titulo-tarjetas{
+    font-size: 3vw;
+    padding: 20px;
+}
+.secciontarjetas{
+    width: 100%;
+    min-height: 400px;
+    background-color: #D94726;
+    color: #F1F1F4;
+    font-family: "Shadows Into Light Two";
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+.tarjeta{
+    flex: 1;
+    max-width: 500px;
+
+    background-color: #F1F1F4;
+    color: #101014;
+
+    border-radius: 15px;
+    padding: 20px;
+
+    text-align: center;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+.tarjeta h2{
+    margin-top: 0;
+}
+.tarjeta p{
+    font-size: 22px;
+}
